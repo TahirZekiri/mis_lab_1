@@ -1,6 +1,9 @@
 # mis_labs
 
-Flutter projects where all mobile information systems are stored.
+LINK TO LAB1:
+https://youtu.be/3mmzvafz2tE
+
+Flutter projects where all mobile information systems laboratory exercises are stored.
 
 ## Getting Started
 
